@@ -34,3 +34,5 @@ I'm still at the beginning of my journey, so there's a lot to learn and plenty o
 ---
 
 Learning something new every day. One step at a time.
+
+This repository is maintained by me as I continue learning and building.
